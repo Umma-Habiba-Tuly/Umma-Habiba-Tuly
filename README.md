@@ -96,33 +96,7 @@
 
 <p><img src="./hs-stats.svg" alt="GitHub Stats" /></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Umma-Habiba-Tuly&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Umma-Habiba-Tuly&theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Umma-Habiba-Tuly&theme=tokyonight" width="60%" alt="GitHub profile details" />
-</picture>
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Umma-Habiba-Tuly&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Umma-Habiba-Tuly&theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Umma-Habiba-Tuly&theme=tokyonight" width="29.5%" alt="Top languages by repo" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Umma-Habiba-Tuly&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Umma-Habiba-Tuly&theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Umma-Habiba-Tuly&theme=tokyonight" width="29.5%" alt="Commits by time of day" />
-</picture>
-<br/>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Umma-Habiba-Tuly&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Umma-Habiba-Tuly&theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Umma-Habiba-Tuly&theme=tokyonight" width="29.5%" alt="GitHub stats" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Umma-Habiba-Tuly&theme=tokyonight">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Umma-Habiba-Tuly&theme=github">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Umma-Habiba-Tuly&theme=tokyonight" width="29.5%" alt="Top languages by commit" />
-</picture>
+<img src="./work-stats.svg" width="100%" alt="431 contributions in the last 12 months on 47 active days (updated 1 Dec 2026). Languages in leadflow and tuly-portfolio: TypeScript 49.6%, Python 46.8%, CSS 2.6%, other 1.0%. leadflow has 223 backend, 111 frontend and 27 browser tests." />
 
 </div>
 
